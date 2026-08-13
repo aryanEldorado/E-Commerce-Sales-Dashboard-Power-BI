@@ -1,8 +1,10 @@
 # E-Commerce Sales Dashboard — Power BI
 
-## 📊 Project Overview
+## 🎯 Project Objective
 
-An interactive E-Commerce Sales Dashboard built using Microsoft Power BI to analyze sales performance, orders, customers, products, regions, categories, and customer segments.
+The objective of this project is to analyze e-commerce sales data using Power BI and create an interactive dashboard to understand sales performance, customer trends, product performance, regional sales, and category-wise performance.
+
+The dashboard provides interactive filters and KPIs to help users quickly identify important sales trends and business insights.
 
 ## 🎯 Objectives
 
@@ -16,11 +18,14 @@ An interactive E-Commerce Sales Dashboard built using Microsoft Power BI to anal
 
 ## 🛠️ Tools & Technologies
 
-- Microsoft Power BI
-- Power Query
+- Power BI
 - DAX
-- CSV Dataset
+- Power Query
+- Microsoft Excel
+- Data Cleaning & Transformation
 - Data Visualization
+- KPI Development
+- Dashboard Design
 
 ## 📈 Dashboard Features
 
@@ -46,15 +51,15 @@ An interactive E-Commerce Sales Dashboard built using Microsoft Power BI to anal
 - Region
 - Category
 - Segment
+- 
+## 📊 Key Insights
 
-## 💡 Key Insights
-
-- Total sales are approximately 2.26M.
-- Technology is the highest-selling category.
-- The West region has the highest sales.
-- Phones and Chairs are among the highest-selling sub-categories.
-- The dashboard allows users to interactively analyze sales performance.
-
+- Total sales generated were approximately 2.26M.
+- Technology was the highest-selling category.
+- The West region generated the highest sales.
+- Phones and Chairs were among the highest-selling sub-categories.
+- Sales increased significantly from 2016 to 2018.
+- The dashboard enables interactive analysis using Year, Region, Category, and Segment filters.
 ## 📷 Dashboard Preview
 
 ![E-Commerce Sales Dashboard](Screenshot%202026-08-13%20212404.png)
@@ -78,6 +83,24 @@ An interactive E-Commerce Sales Dashboard built using Microsoft Power BI to anal
 - Data Visualization
 - Interactive Dashboard Design
 - Business Data Analysis
+
+## 💼 Project Presentation
+
+This project demonstrates practical skills in:
+
+- Data Analysis
+- Power BI Dashboard Development
+- DAX Measures
+- Data Cleaning
+- Data Transformation
+- Business Intelligence
+- Data Visualization
+- KPI Analysis
+
+### 📌 Project Links
+
+- GitHub Repository: [E-Commerce Sales Dashboard](https://github.com/aryanEldorado/E-Commerce-Sales-Dashboard-Power-BI)
+- Dashboard: E-Commerce Sales Dashboard
 
 ## 👨‍💻 Author
 
