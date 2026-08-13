@@ -57,7 +57,7 @@ An interactive E-Commerce Sales Dashboard built using Microsoft Power BI to anal
 
 ## 📷 Dashboard Preview
 
-![E-Commerce Sales Dashboard](Screenshot 2026-08-13 212404.png)
+![E-Commerce Sales Dashboard](your-screenshot-file.png)
 
 ## 📂 Project Files
 
